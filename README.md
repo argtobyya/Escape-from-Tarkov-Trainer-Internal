@@ -1,6 +1,6 @@
 Escape from Tarkov Trainer — Internal
-https://github.com/user-attachments/assets/ed812438-c0ee-408c-8722-970186f4c51b
-https://github.com/user-attachments/assets/e5e3b0ca-4d46-464f-a3e1-930029691aff
+<img width="1718" height="864" alt="161339807-3517e251-293b-4b44-8d47-b046cb35727c" src="https://github.com/user-attachments/assets/853d2122-1120-4e2a-95d0-e34ae83fdb77" />
+<img width="1430" height="453" alt="222186879-a88a267e-16ba-4532-85ec-8cb385737947" src="https://github.com/user-attachments/assets/24a3cb99-dfc4-43aa-878d-6da4b6275a01" />
 
 ⚠️ Disclaimer: This is an internal trainer/cheat for Escape from Tarkov. Use at your own risk. The author is not responsible for bans, account loss, or any consequences of use. For educational/offline purposes only.
 
